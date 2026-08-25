@@ -23,11 +23,11 @@ Betweenness Centrality was implemented using Brandes' algorithm. For each source
 
 PageRank was implemented using an iterative approach. Each node initially receives an equal score, which is then repeatedly updated based on:
 
-Incoming connections
-The PageRank of neighbouring nodes
-The number of outgoing edges
-The damping factor
-Random teleportation
+- Incoming connections
+- The PageRank of neighbouring nodes
+- The number of outgoing edges
+- The damping factor
+- Random teleportation
 
 Special consideration was given to nodes with no outgoing edges.
 
@@ -35,13 +35,13 @@ Special consideration was given to nodes with no outgoing edges.
 The different rankings demonstrate that the two measures capture different aspects of node importance. Betweenness focuses on a node's role in connecting different parts of a network, while PageRank focuses on influence through incoming connections.
 
 ## Technologies
-Python
-NetworkX
-Graph Algorithms
-Breadth-First Search
-PageRank
-Betweenness Centrality
-Network Analysis
-Validation
+- Python
+- NetworkX
+- Graph Algorithms
+- Breadth-First Search
+- PageRank
+- Betweenness Centrality
+- Network Analysis
+- Validation
 
 The custom implementations were compared against NetworkX's centrality functions to verify the results and identify implementation issues. This helped validate the algorithms and improve the handling of edge cases such as nodes with no outgoing edges.
