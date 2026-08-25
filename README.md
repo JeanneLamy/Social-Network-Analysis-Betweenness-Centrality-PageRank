@@ -1,4 +1,4 @@
-## Social Network Analysis: Centrality Algorithms
+# Social Network Analysis: Centrality Algorithms
 ## Overview
 
 This project analyses a large social network graph to identify the most important and influential nodes using two centrality measures:
@@ -9,7 +9,7 @@ PageRank – identifies nodes that are influential based on incoming connections
 The project involved implementing both algorithms from scratch and comparing the results with NetworkX implementations.
 
 ## Algorithms
-## Betweenness Centrality
+### Betweenness Centrality
 
 Betweenness Centrality was implemented using Brandes' algorithm. For each source node, the algorithm:
 
@@ -19,7 +19,7 @@ Betweenness Centrality was implemented using Brandes' algorithm. For each source
 4. Back-propagates dependencies through the graph.
 5. Calculates the centrality score for each node.
 
-## PageRank
+### PageRank
 
 PageRank was implemented using an iterative approach. Each node initially receives an equal score, which is then repeatedly updated based on:
 
